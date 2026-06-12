@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# kaggle credentials
+kaggle.json
+
+# sql seed files
+*.sql
